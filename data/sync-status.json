@@ -1,21 +1,17 @@
 {
-  "updated_at": "2026-12-24T10:08:45.882259+00:00",
+  "updated_at": "2026-12-24T18:40:03.020042+00:00",
   "sources_attempted": [
     "ted",
     "funding-tenders",
     "inpa"
   ],
-  "items_seen": 20,
-  "items_published": 20,
+  "items_seen": 70,
+  "items_published": 70,
   "unresolved_specific_links": 0,
   "errors": [
     {
       "source": "ted",
       "error": "HTTP Error 400: Bad Request"
-    },
-    {
-      "source": "funding-tenders",
-      "error": "HTTP Error 504: Gateway Timeout"
     }
   ],
   "mode": "live"
