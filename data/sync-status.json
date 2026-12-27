@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T21:42:22.282187+00:00",
+  "updated_at": "2026-12-27T05:31:41.460140+00:00",
   "sources_attempted": [
     "ted",
     "funding-tenders",
@@ -15,7 +15,7 @@
     },
     {
       "source": "funding-tenders",
-      "error": "The read operation timed out"
+      "error": "HTTP Error 504: Gateway Timeout"
     }
   ],
   "mode": "live"
